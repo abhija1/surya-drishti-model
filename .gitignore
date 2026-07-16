@@ -1,0 +1,15 @@
+cd ~/surya-drishti
+cat > .gitignore << 'EOF'
+data/raw/
+data/processed/
+data/features/
+*.fits
+*.gz
+*.zip
+*.parquet
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.DS_Store
+EOF
